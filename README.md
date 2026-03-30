@@ -4,7 +4,7 @@
 </div>
 ## 💻 Systems Engineering Student and Developer in Training
 
-I am a **7th-semester Systems Engineering student** at **Universidad El Bosque**.
+I am a **8th-semester Systems Engineering student** at **Universidad El Bosque**.
 
 I primarily focus on **Backend Development**, where I apply the **MVC (Model-View-Controller) pattern** to structure robust and maintainable applications. Furthermore, I am proficient in the **software design phase**, creating detailed diagrams, such as **database schemas** and **class diagrams**, to ensure a solid architectural foundation before coding.
 
